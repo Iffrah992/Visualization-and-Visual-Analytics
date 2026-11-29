@@ -1,0 +1,25 @@
+/* Dash loads every file in /assets automatically */
+body { margin: 0; background: #f3f5f7; font-family: Arial, sans-serif; color: #222; }
+.header { background: #1f6f8b; color: white; padding: 14px 24px; }
+.header h1 { margin: 0 0 4px 0; font-size: 26px; }
+.header p { margin: 0; font-size: 13px; opacity: 0.9; }
+.body { display: flex; gap: 16px; padding: 16px; align-items: flex-start; }
+.sidebar { width: 270px; flex-shrink: 0; background: white; border-radius: 8px; padding: 16px;
+           box-shadow: 0 1px 3px rgba(0,0,0,0.1); position: sticky; top: 16px; }
+.sidebar h3 { margin-top: 0; }
+.sidebar label { display: block; font-weight: bold; font-size: 13px; margin: 14px 0 6px; }
+.sidebar input[type=checkbox], .sidebar input[type=radio] { margin-right: 4px; }
+.search { width: 100%; padding: 6px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; }
+.reset { width: 100%; margin-top: 10px; padding: 8px; background: #e07a5f; color: white;
+         border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+.selection { font-size: 13px; }
+.main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.row { display: flex; gap: 16px; }
+.row > .card { flex: 1; min-width: 0; }
+.card { background: white; border-radius: 8px; padding: 10px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+.hint { font-size: 12px; color: #666; margin: 4px 10px; }
+.kpi-row { display: flex; gap: 16px; }
+.kpi { flex: 1; background: white; border-radius: 8px; padding: 14px; text-align: center;
+       box-shadow: 0 1px 3px rgba(0,0,0,0.1); border-top: 4px solid #1f6f8b; }
+.kpi-value { font-size: 24px; font-weight: bold; color: #1f6f8b; }
+.kpi-label { font-size: 12px; color: #666; margin-top: 4px; }

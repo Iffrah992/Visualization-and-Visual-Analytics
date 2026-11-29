@@ -1,0 +1,56 @@
+country,iso3,region
+United Kingdom,GBR,UK & Ireland
+Ireland,IRL,UK & Ireland
+Guernsey,GGY,UK & Ireland
+France,FRA,Western Europe
+Germany,DEU,Western Europe
+Netherlands,NLD,Western Europe
+Belgium,BEL,Western Europe
+Luxembourg,LUX,Western Europe
+Austria,AUT,Western Europe
+Switzerland,CHE,Western Europe
+Italy,ITA,Southern Europe
+Spain,ESP,Southern Europe
+Portugal,PRT,Southern Europe
+Greece,GRC,Southern Europe
+Malta,MLT,Southern Europe
+Cyprus,CYP,Southern Europe
+Croatia,HRV,Southern Europe
+Slovenia,SVN,Southern Europe
+Sweden,SWE,Northern Europe
+Denmark,DNK,Northern Europe
+Norway,NOR,Northern Europe
+Finland,FIN,Northern Europe
+Iceland,ISL,Northern Europe
+Estonia,EST,Northern Europe
+Lithuania,LTU,Northern Europe
+Czech Republic,CZE,Eastern Europe
+Slovakia,SVK,Eastern Europe
+Hungary,HUN,Eastern Europe
+Poland,POL,Eastern Europe
+Romania,ROU,Eastern Europe
+Bulgaria,BGR,Eastern Europe
+Russia,RUS,Eastern Europe
+United States,USA,North America
+Canada,CAN,North America
+Argentina,ARG,South America
+Chile,CHL,South America
+Hong Kong,HKG,Asia & Pacific
+Taiwan,TWN,Asia & Pacific
+South Korea,KOR,Asia & Pacific
+India,IND,Asia & Pacific
+Singapore,SGP,Asia & Pacific
+Australia,AUS,Asia & Pacific
+Maldives,MDV,Asia & Pacific
+Kyrgyzstan,KGZ,Asia & Pacific
+Afghanistan,AFG,Asia & Pacific
+French Polynesia,PYF,Asia & Pacific
+Israel,ISR,Middle East
+Bahrain,BHR,Middle East
+United Arab Emirates,ARE,Middle East
+Qatar,QAT,Middle East
+South Africa,ZAF,Africa
+Kenya,KEN,Africa
+Reunion,REU,Africa
+French Guiana,GUF,South America
+Guadeloupe,GLP,North America
